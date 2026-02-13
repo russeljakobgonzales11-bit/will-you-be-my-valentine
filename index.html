@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For My Valentine ❤️</title>
+    <style>
+        body { text-align: center; font-family: Arial, sans-serif; background: linear-gradient(to right, #ff9a9e, #fad0c4); padding-top: 100px; }
+        h1 { font-size: 40px; color: white; }
+        p { color: white; font-size: 20px; }
+        button { padding: 15px 30px; font-size: 18px; margin: 10px; border: none; border-radius: 20px; cursor: pointer; }
+        #yes { background-color: red; color: white; }
+        #no { background-color: white; }
+    </style>
+</head>
+<body>
+<h1>Hi Love ❤️</h1>
+<p>I made something special for you...</p>
+<button onclick="showQuestion()">Click Me 💌</button>
+<div id="question" style="display:none;">
+    <h1>Will you be my Valentine? 💖</h1>
+    <button id="yes" onclick="yesAnswer()">YES 😍</button>
+    <button id="no" onclick="moveButton()">No 😅</button>
+</div>
+<script>
+function showQuestion() { document.getElementById("question").style.display = "block"; }
+function yesAnswer() { document.body.innerHTML = "<h1>YAYYY I LOVE YOU SO MUCH ❤️😭</h1>"; }
+function moveButton() { let button = document.getElementById("no"); button.style.position = "absolute"; button.style.left = Math.random() * window.innerWidth + "px"; button.style.top = Math.random() * window.innerHeight + "px"; }
+</script>
+</body>
+</html>
